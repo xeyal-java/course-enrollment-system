@@ -1,0 +1,22 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1.0.4
+      author: Khayal-Gasimov
+      changes:
+        - createIndex:
+            indexName: idx_student_course_passed
+            tableName: student_course_result
+            columns:
+              - column:
+                  name: student_id
+              - column:
+                  name: course_name
+
+        - createIndex:
+            indexName: idx_student_course_enroll
+            tableName: course_enrollment
+            columns:
+              - column:
+                  name: student_id
+              - column:
+                  name: course_id

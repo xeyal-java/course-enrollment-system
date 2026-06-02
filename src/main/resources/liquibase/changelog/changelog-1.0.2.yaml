@@ -1,0 +1,34 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1.0.2
+      author: Khayal-Gasimov
+      changes:
+        - createTable:
+            tableName: student_course_result
+            columns:
+              - column:
+                  name: id
+                  type: BIGSERIAL
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: student_id
+                  type: BIGINT
+                  constraints:
+                    foreignKeyName: fk_result_student
+                    references: student(id)
+              - column:
+                  name: course_name
+                  type: VARCHAR(100)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: grade
+                  type: VARCHAR(2)
+              - column:
+                  name: passed
+                  type: BOOLEAN
+                  constraints:
+                    nullable: false

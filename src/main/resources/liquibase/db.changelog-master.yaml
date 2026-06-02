@@ -1,0 +1,11 @@
+databaseChangeLog:
+  - include:
+      file: liquibase/changelog/changelog-1.0.0.yaml
+  - include:
+      file: liquibase/changelog/changelog-1.0.1.yaml
+  - include:
+      file: liquibase/changelog/changelog-1.0.2.yaml
+  - include:
+      file: liquibase/changelog/changelog-1.0.3.yaml
+  - include:
+      file: liquibase/changelog/changelog-1.0.4.yaml
