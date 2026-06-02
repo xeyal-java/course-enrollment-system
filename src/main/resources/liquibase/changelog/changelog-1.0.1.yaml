@@ -1,0 +1,33 @@
+databaseChangeLog:
+  - changeSet:
+      id: 1.0.1
+      author: Khayal-Gasimov
+      changes:
+        - createTable:
+            tableName: course
+            columns:
+              - column:
+                  name: id
+                  type: BIGSERIAL
+                  autoIncrement: true
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: name
+                  type: VARCHAR(100)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: capacity
+                  type: INT
+                  constraints:
+                    nullable: false
+              - column:
+                  name: min_gpa
+                  type: NUMERIC(3, 2)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: prerequisite_course_name
+                  type: VARCHAR(100)
